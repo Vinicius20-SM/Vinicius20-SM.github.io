@@ -3,41 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vinícius Santos | Desenvolvedor Full Stack</title>
+    <title>Vinícius Santos — Desenvolvedor Full Stack</title>
     
     <!-- Meta Tags para SEO & Redes Sociais -->
-    <meta name="description" content="Portfólio de Vinícius Santos. Desenvolvedor focado em Python, Java, JavaScript, APIs REST e soluções Full Stack. Conheça meus projetos.">
+    <meta name="description" content="Portfólio de Vinícius Santos. Desenvolvedor focado em Python, Java, JavaScript, APIs REST e soluções Full Stack.">
     <meta name="author" content="Vinícius Santos de Moura">
-    <meta property="og:title" content="Vinícius Santos | Desenvolvedor Full Stack">
+    <meta property="og:title" content="Vinícius Santos — Desenvolvedor Full Stack">
     <meta property="og:description" content="Desenvolvedor de Software em formação. Python, FastAPI, Java, Spring Boot, JavaScript e React.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vinicius20-sm.github.io/">
     
     <!-- Favicon -->
-    <link rel="icon" href="https://avatars.githubusercontent.com/u/267469940?v=4" type="image/png">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230a0a0a'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='32' fill='%23ffffff'>V.</text></svg>" type="image/svg+xml">
 
-    <!-- Fontes do Google (Inter & Plus Jakarta Sans) -->
+    <!-- Fontes do Google (Plus Jakarta Sans, Inter & JetBrains Mono) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Devicon (Ícones oficiais de tecnologias) -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="portifolio.css">
 </head>
 <body>
 
-    <!-- Navegação Superior Fixa -->
+    <!-- Navegação Superior -->
     <header class="header">
-        <nav class="nav-container">
-            <a href="#" class="logo">Vinícius<span>.dev</span></a>
-            <ul class="nav-links">
+        <nav class="nav-container" aria-label="Navegação principal">
+            <a href="#" class="logo">Vinícius<span></span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#habilidades">Stack</a></li>
                 <li><a href="#projetos">Projetos</a></li>
                 <li><a href="#trajetoria">Trajetória</a></li>
-                <li><a href="#contato" class="btn-nav">Fale Comigo</a></li>
+                <li><a href="#contato" class="btn-nav">Contato</a></li>
             </ul>
         </nav>
     </header>
@@ -47,24 +50,21 @@
         <!-- Seção Hero / Apresentação -->
         <section class="hero" id="sobre">
             <div class="hero-content">
-                <div class="status-badge">
-                    <span class="status-dot"></span>
-                    Disponível para novas oportunidades
-                </div>
+                <p class="hero-eyebrow">Desenvolvedor Full Stack • ADS</p>
                 <h1 class="hero-title">
-                    Construindo soluções robustas da <span>Web</span> ao <span>Back-end</span>.
+                    Código direto ao ponto, da API à interface.
                 </h1>
                 <p class="hero-description">
-                    Olá! Meu nome é <strong>Vinícius Santos</strong>. Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> com foco na criação de APIs eficientes, arquitetura limpa e interfaces modernas com <strong>Python, Java e JavaScript</strong>.
+                    Sou <strong>Vinícius Santos</strong>, estudante de Análise e Desenvolvimento de Sistemas. Desenvolvo APIs REST e aplicações web com foco em organização, clareza e código sustentável usando <strong>Python, Java e JavaScript</strong>.
                 </p>
                 <div class="hero-actions">
-                    <a href="#projetos" class="btn btn-primary">Explorar Projetos</a>
-                    <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
+                    <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+                    <a href="#contato" class="btn btn-secondary">Fale comigo</a>
                 </div>
             </div>
+
             <div class="hero-avatar-wrapper">
-                <div class="avatar-ring">
-                    
+                <div class="avatar-frame">
                     <img src="img/imagem-perfil.jpg" alt="Foto de perfil de Vinícius Santos" class="avatar-img">
                 </div>
             </div>
@@ -73,204 +73,173 @@
         <!-- Seção Habilidades / Stack -->
         <section class="section" id="habilidades">
             <div class="section-header">
-                <span class="section-subtitle">Tecnologias</span>
-                <h2 class="section-title">Minhas Ferramentas de Trabalho</h2>
+                <span class="section-index">01 / Stack</span>
+                <h2 class="section-title">Tecnologias</h2>
             </div>
 
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <i class="devicon-python-plain colored"></i>
-                    <span>Python</span>
+            <div class="stack-groups">
+                <div class="stack-group">
+                    <h3 class="stack-label">Back-end &amp; APIs</h3>
+                    <ul class="stack-list">
+                        <li>Python</li>
+                        <li>FastAPI</li>
+                        <li>Java</li>
+                        <li>Spring Boot</li>
+                        <li>SQLite / SQL</li>
+                    </ul>
                 </div>
-                <div class="skill-card">
-                    <i class="devicon-fastapi-plain colored"></i>
-                    <span>FastAPI</span>
+
+                <div class="stack-group">
+                    <h3 class="stack-label">Front-end</h3>
+                    <ul class="stack-list">
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
                 </div>
-                <div class="skill-card">
-                    <i class="devicon-java-plain colored"></i>
-                    <span>Java</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-spring-original colored"></i>
-                    <span>Spring Boot</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-javascript-plain colored"></i>
-                    <span>JavaScript</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-react-original colored"></i>
-                    <span>React</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-html5-plain colored"></i>
-                    <span>HTML</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-css3-plain colored"></i>
-                    <span>CSS</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-sqlite-plain colored"></i>
-                    <span>SQLite / SQL</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-git-plain colored"></i>
-                    <span>Git</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-github-original"></i>
-                    <span>GitHub</span>
-                </div>
-                <div class="skill-card">
-                    <i class="devicon-vscode-plain colored"></i>
-                    <span>VS Code</span>
+
+                <div class="stack-group">
+                    <h3 class="stack-label">Ferramentas</h3>
+                    <ul class="stack-list">
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Seção Projetos -->
+        <!-- Seção Projetos (Grid 2x2 simétrico) -->
         <section class="section" id="projetos">
             <div class="section-header">
-                <span class="section-subtitle">Portfólio</span>
-                <h2 class="section-title">Projetos em Destaque</h2>
+                <span class="section-index">02 / Portfólio</span>
+                <h2 class="section-title">Projetos</h2>
             </div>
 
             <div class="projects-grid">
                 
-                <!-- Projeto 1: Freelance / Produção -->
-                <article class="project-card featured">
-                    <div class="card-badge">Freelance</div>
-                    <div class="card-body">
-                        <h3>Yvii Works</h3>
-                        <p class="project-desc">
-                            Website comercial desenvolvido sob medida para um cliente do segmento de impressão 3D e Pixel Art. Foco em layout atrativo, responsividade e apresentação do catálogo de produtos.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">GitHub Pages</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://yvii-works.github.io/yvii-works-impressoes-3d-e-pixel-art/" target="_blank" rel="noopener noreferrer" class="btn btn-card-primary">
-                                Visitar Site
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                            </a>
-                        </div>
+                <!-- Projeto 1 -->
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-num">01</span>
+                        <span class="card-badge">Freelance</span>
+                    </div>
+                    <h3>Yvii Works</h3>
+                    <p class="project-desc">
+                        Site comercial desenvolvido sob medida para um cliente de impressão 3D e Pixel Art, com foco em apresentação de catálogo e responsividade.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">GitHub Pages</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://yvii-works.github.io/yvii-works-impressoes-3d-e-pixel-art/" target="_blank" rel="noopener noreferrer" class="project-link">
+                            Visitar site
+                            <span aria-hidden="true">↗</span>
+                        </a>
                     </div>
                 </article>
 
-                <!-- Projeto 2: API de Finanças -->
+                <!-- Projeto 2 -->
                 <article class="project-card">
-                    <div class="card-body">
-                        <h3>API de Finanças Pessoais</h3>
-                        <p class="project-desc">
-                            API REST estruturada para gerenciamento orçamentário. Permite controle de despesas e receitas, persistência de dados com SQLite e documentação interativa com Swagger/OpenAPI.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">FastAPI</span>
-                            <span class="tag">SQLite</span>
-                            <span class="tag">REST API</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Vinicius20-SM/api-financas-pessoais" target="_blank" rel="noopener noreferrer" class="btn btn-card-secondary">
-                                Ver no GitHub
-                                <i class="devicon-github-original"></i>
-                            </a>
-                        </div>
+                    <div class="project-top">
+                        <span class="project-num">02</span>
+                    </div>
+                    <h3>API de Finanças Pessoais</h3>
+                    <p class="project-desc">
+                        API REST para controle orçamentário com registro de receitas e despesas, persistência em SQLite e documentação interativa via Swagger/OpenAPI.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">SQLite</span>
+                        <span class="tag">REST API</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Vinicius20-SM/api-financas-pessoais" target="_blank" rel="noopener noreferrer" class="project-link">
+                            Ver no GitHub
+                            <span aria-hidden="true">↗</span>
+                        </a>
                     </div>
                 </article>
 
-                <!-- Projeto 3: Analisador de Sentimentos Java -->
+                <!-- Projeto 3 -->
                 <article class="project-card">
-                    <div class="card-body">
-                        <h3>Analisador de Sentimentos</h3>
-                        <p class="project-desc">
-                            Aplicação Full Stack baseada no ecossistema Java. Integração com banco de dados via Spring Data JPA, arquitetura em camadas e interface para visualização das análises textuais.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tag">Java</span>
-                            <span class="tag">Spring Boot</span>
-                            <span class="tag">JPA / Hibernate</span>
-                            <span class="tag">Web UI</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Vinicius20-SM/analisador-sentimentos-java" target="_blank" rel="noopener noreferrer" class="btn btn-card-secondary">
-                                Ver no GitHub
-                                <i class="devicon-github-original"></i>
-                            </a>
-                        </div>
+                    <div class="project-top">
+                        <span class="project-num">03</span>
                     </div>
-                </article>
-
-                <!-- Projeto 4: Calculadora de IMC -->
-                <article class="project-card">
-                    <div class="card-body">
-                        <h3>Calculadora de IMC</h3>
-                        <p class="project-desc">
-                            Aplicação interativa no navegador para cálculo rápido do Índice de Massa Corporal (IMC) com classificação automática do peso e interface responsiva.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Vinicius20-SM/Calculadora_IMC" target="_blank" rel="noopener noreferrer" class="btn btn-card-secondary">
-                                Ver no GitHub
-                                <i class="devicon-github-original"></i>
-                            </a>
-                        </div>
+                    <h3>Analisador de Sentimentos</h3>
+                    <p class="project-desc">
+                        Aplicação Full Stack em Java com arquitetura em camadas, persistência via Spring Data JPA e interface web para visualizar análises textuais.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">JPA / Hibernate</span>
+                        <span class="tag">Web UI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Vinicius20-SM/analisador-sentimentos-java" target="_blank" rel="noopener noreferrer" class="project-link">
+                            Ver no GitHub
+                            <span aria-hidden="true">↗</span>
+                        </a>
                     </div>
                 </article>
 
             </div>
         </section>
 
-        <!-- Seção Trajetória: Formação & Experiência -->
+        <!-- Seção Trajetória -->
         <section class="section" id="trajetoria">
             <div class="section-header">
-                <span class="section-subtitle">Histórico</span>
-                <h2 class="section-title">Formação & Experiência</h2>
+                <span class="section-index">03 / Histórico</span>
+                <h2 class="section-title">Formação &amp; Trajetória</h2>
             </div>
 
             <div class="timeline-grid">
                 <div class="timeline-column">
-                    <h3 class="column-title"> Educação & Certificações</h3>
+                    <h3 class="column-title">Educação &amp; Certificações</h3>
                     
                     <div class="timeline-item">
-                        <div class="item-badge">Em andamento</div>
+                        <div class="timeline-meta">
+                            <span class="item-badge">Em andamento</span>
+                            <span class="period">3º Período</span>
+                        </div>
                         <h4>Análise e Desenvolvimento de Sistemas</h4>
-                        <p class="institution">Universidade Estácio de Sá</p>
-                        <p class="period">Graduação Tecnológica • 3º Período</p>
+                        <p class="institution">Universidade Estácio de Sá — Graduação Tecnológica</p>
                     </div>
 
                     <div class="timeline-item">
-                        <div class="item-badge">Certificado</div>
+                        <div class="timeline-meta">
+                            <span class="item-badge">Certificado</span>
+                        </div>
                         <h4>Computação em Nuvem (Cloud Computing)</h4>
-                        <p class="institution">SENAI</p>
-                        <p class="period">Fundamentos de arquitetura em nuvem e infraestrutura</p>
+                        <p class="institution">SENAI — Fundamentos de arquitetura em nuvem e infraestrutura</p>
                     </div>
 
                     <div class="timeline-item">
-                        <div class="item-badge">Certificado</div>
-                        <h4>Java com Inteligência artificial</h4>
-                        <p class="institution">DIOCAMP</p>
-                        <p class="period">Fundamentos de Java e sua implementação com a inteligência artficial</p>
+                        <div class="timeline-meta">
+                            <span class="item-badge">Certificado</span>
+                        </div>
+                        <h4>Java com Inteligência Artificial</h4>
+                        <p class="institution">DIOCAMP — Fundamentos de Java e integração com IA</p>
                     </div>
-                    
                 </div>
 
                 <div class="timeline-column">
-                    <h3 class="column-title"> Experiência & Bagagem</h3>
+                    <h3 class="column-title">Experiência</h3>
                     
                     <div class="timeline-item">
-                        <h4>Transição de Carreira & Foco Tech</h4>
+                        <div class="timeline-meta">
+                            <span class="item-badge">Transição</span>
+                        </div>
+                        <h4>Logística &amp; Administração → Tecnologia</h4>
                         <p class="institution">Desenvolvimento de Software</p>
                         <p class="description">
-                            Bagagem profissional anterior nas áreas de logística e administração, consolidando soft skills cruciais: organização metódica, resolução de problemas sob pressão, trabalho em equipe e compromisso com entregas.
+                            Experiência prévia nas áreas de logística e administração, onde desenvolvi organização, resolução de problemas sob pressão e compromisso com prazos — base que aplico hoje no desenvolvimento de software.
                         </p>
                     </div>
                 </div>
@@ -279,41 +248,30 @@
 
         <!-- Seção Contato -->
         <section class="section contact-section" id="contato">
-            <div class="contact-box">
-                <span class="section-subtitle">Vamos conversar?</span>
-                <h2 class="section-title">Entre em Contato</h2>
-                <p class="contact-text">
-                    Estou aberto a oportunidades profissionais, estágio, vagas júnior e projetos freelance. Envie uma mensagem!
-                </p>
+            <div class="section-header">
+                <span class="section-index">04 / Contato</span>
+                <h2 class="section-title">Vamos conversar</h2>
+            </div>
 
-                <div class="contact-cards">
-                    <a href="mailto:viniciusdev28@gmail.com" class="contact-card">
-                        <div class="icon-wrap">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                        </div>
-                        <div>
-                            <span class="label">E-mail</span>
-                        </div>
-                    </a>
+            <p class="contact-text">
+                Aberto a oportunidades de estágio, vagas júnior e projetos freelance.
+            </p>
 
-                    <a href="https://www.linkedin.com/in/vinicius-santos-moura/" target="_blank" rel="noopener noreferrer" class="contact-card">
-                        <div class="icon-wrap">
-                            <i class="devicon-linkedin-plain"></i>
-                        </div>
-                        <div>
-                            <span class="label">LinkedIn</span>
-                        </div>
-                    </a>
+            <div class="contact-cards">
+                <a href="mailto:viniciusdev28@gmail.com" class="contact-card">
+                    <span class="label">E-mail</span>
+                    
+                </a>
 
-                    <a href="https://github.com/Vinicius20-SM" target="_blank" rel="noopener noreferrer" class="contact-card">
-                        <div class="icon-wrap">
-                            <i class="devicon-github-original"></i>
-                        </div>
-                        <div>
-                            <span class="label">GitHub</span>
-                        </div>
-                    </a>
-                </div>
+                <a href="https://www.linkedin.com/in/vinicius-santos-moura/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <span class="label">LinkedIn</span>
+                    
+                </a>
+
+                <a href="https://github.com/Vinicius20-SM" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <span class="label">GitHub</span>
+                    
+                </a>
             </div>
         </section>
 
@@ -322,10 +280,11 @@
     <!-- Rodapé -->
     <footer class="footer">
         <div class="footer-content">
-            <p>© 2026 Vinícius Santos. Desenvolvido com HTML, CSS e JavaScript.</p>
-            <p class="footer-sub">Hospedado no GitHub Pages</p>
+            <p>© 2026 Vinícius Santos</p>
+            <p class="footer-sub">HTML • CSS • JavaScript</p>
         </div>
     </footer>
 
+    <script src="portifolio.js"></script>
 </body>
 </html>
